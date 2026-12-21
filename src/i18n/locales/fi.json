@@ -162,8 +162,6 @@
         "remove_group": "Poista ryhmä",
         "rename_group": "Nimeä ryhmä uudelleen",
         "restore_members": "Palauta jäsenet",
-        "restore_members_header": "Palauta ryhmäjäsenyydet",
-        "restore_members_info": "Lähettää ryhmäjäsenyyden uudelleen kaikille jäsenille. Käytä tätä, jos ryhmä lakkasi toimimasta, vaikka sen jäsenet toimivat yksittäin (esim. sähkökatkon jälkeen).",
         "settings": "Asetukset"
     },
     "health": {

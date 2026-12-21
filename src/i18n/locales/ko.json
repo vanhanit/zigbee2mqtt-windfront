@@ -162,8 +162,6 @@
         "remove_group": "그룹 제거",
         "rename_group": "그룹 이름 변경",
         "restore_members": "Restore members",
-        "restore_members_header": "Restore group memberships",
-        "restore_members_info": "Re-sends the group membership to all members. Use this if the group stopped responding while its members still work individually (e.g. after a power loss).",
         "settings": "설정"
     },
     "health": {

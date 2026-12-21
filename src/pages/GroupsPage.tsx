@@ -1,5 +1,5 @@
 import NiceModal from "@ebay/nice-modal-react";
-import { faEdit, faPlus, faServer, faTrash } from "@fortawesome/free-solid-svg-icons";
+import { faArrowsRotate, faEdit, faPlus, faServer, faTrash } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import type { ColumnDef } from "@tanstack/react-table";
 import { useCallback, useMemo, useState } from "react";
@@ -200,6 +200,21 @@ export default function GroupsPage() {
                             disabled={group.friendly_name === "default_bind_group"}
                         >
                             <FontAwesomeIcon icon={faEdit} />
+                        </Button>
+                        <Button<void>
+                            className="btn btn-sm btn-square btn-outline btn-primary join-item"
+                            onClick={async () =>
+                                await sendMessage(
+                                    sourceIdx,
+                                    // @ts-expect-error not yet in upstream Zigbee2MQTT API types
+                                    "bridge/request/group/members/restore",
+                                    { group: group.id.toString() },
+                                )
+                            }
+                            title={t(($) => $.restore_members)}
+                            disabled={group.members.length === 0}
+                        >
+                            <FontAwesomeIcon icon={faArrowsRotate} />
                         </Button>
                         <ConfirmButton<[number, string]>
                             title={t(($) => $.remove_group)}

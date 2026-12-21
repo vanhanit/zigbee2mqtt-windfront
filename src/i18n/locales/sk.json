@@ -162,8 +162,6 @@
         "remove_group": "Odstrániť skupinu",
         "rename_group": "Premenovať skupinu",
         "restore_members": "Restore members",
-        "restore_members_header": "Restore group memberships",
-        "restore_members_info": "Re-sends the group membership to all members. Use this if the group stopped responding while its members still work individually (e.g. after a power loss).",
         "settings": "Nastavenia"
     },
     "health": {
