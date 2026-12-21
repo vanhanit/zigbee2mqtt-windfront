@@ -5,6 +5,7 @@ import AddScene from "../../device-page/AddScene.js";
 import RecallRemove from "../../device-page/RecallRemove.js";
 import AddDeviceToGroup from "../AddDeviceToGroup.js";
 import GroupMembers from "../GroupMembers.js";
+import RestoreGroupMembers from "../RestoreGroupMembers.js";
 
 type DevicesProps = {
     sourceIdx: number;
@@ -30,6 +31,11 @@ export default function Devices({ sourceIdx, group }: DevicesProps) {
                 <div className="card card-border bg-base-200 border-base-300 rounded-box shadow-md flex-1">
                     <div className="card-body p-4">
                         <AddScene sourceIdx={sourceIdx} target={group} deviceState={{}} />
+                    </div>
+                </div>
+                <div className="card card-border bg-base-200 border-base-300 rounded-box shadow-md flex-1">
+                    <div className="card-body p-4">
+                        <RestoreGroupMembers sourceIdx={sourceIdx} group={group} />
                     </div>
                 </div>
             </div>

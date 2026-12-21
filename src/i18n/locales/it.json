@@ -161,6 +161,9 @@
         "remove_from_group": "Rimuovi dal gruppo",
         "remove_group": "Rimuovi gruppo",
         "rename_group": "Rinomina gruppo",
+        "restore_members": "Restore members",
+        "restore_members_header": "Restore group memberships",
+        "restore_members_info": "Re-sends the group membership to all members. Use this if the group stopped responding while its members still work individually (e.g. after a power loss).",
         "settings": "Impostazioni"
     },
     "health": {
